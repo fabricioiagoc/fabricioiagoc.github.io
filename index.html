@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fabricio Iago — Marketing USP, Novos Negócios &amp; IA Aplicada</title>
+  <meta name="description" content="Portfólio pessoal de Fabricio Iago Macedo de Carvalho: Marketing na USP, startups B2B, estratégia de mercado, dados e produtos construídos com IA aplicada." />
+  <meta property="og:title" content="Fabricio Iago — Marketing USP, Novos Negócios & IA Aplicada" />
+  <meta property="og:description" content="O construtor que mostra o caminho enquanto abre a mata. Estratégia B2B, dados e ferramentas com IA em produção." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c0a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d4a259' font-family='sans-serif' font-weight='600' font-size='28'%3EFI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#topo">Pular para o conteúdo</a>
+  <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+  <header class="nav" role="banner">
+    <a class="nav__brand" href="#topo">FABRICIO IAGO</a>
+    <nav class="nav__links" aria-label="Navegação principal">
+      <a href="#trilha">Trilha</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#competencias">Stack</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="nav__clock" aria-label="Horário atual em São Paulo">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="sp-clock">SP · --:--:--</span>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="eyebrow reveal">
+          <span class="dot" aria-hidden="true"></span>
+          SÃO PAULO, BR · MARKETING USP · NOVOS NEGÓCIOS &amp; IA
+        </p>
+
+        <h1 class="hero__title reveal">
+          O construtor que mostra<br />
+          o caminho enquanto<br />
+          abre a <em>mata</em>.
+        </h1>
+
+        <p class="hero__sub reveal">
+          Estudante de Marketing na <strong>USP</strong> com perfil empreendedor e inglês C1.
+          Atuo entre Estratégia, Dados e IA aplicada para tirar produtos, análises e operações B2B do papel rápido.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary" href="#projetos">Ver projetos reais</a>
+          <a class="btn btn--ghost" href="https://linkedin.com/in/fabricio-iago" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://github.com/fabricioiagoc" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+
+        <dl class="metrics reveal" aria-label="Indicadores de entregas reais">
+          <div class="metric">
+            <dt>Concorrentes mapeados</dt>
+            <dd>18</dd>
+            <span class="metric__note">Matriz e radar para a Diretoria</span>
+          </div>
+          <div class="metric">
+            <dt>Base de outbound B2B</dt>
+            <dd>10 mil</dd>
+            <span class="metric__note">Decisores em 1,2 mil empresas</span>
+          </div>
+          <div class="metric">
+            <dt>Setores industriais</dt>
+            <dd>8</dd>
+            <span class="metric__note">ICP com CNAE, SIC e NAICS</span>
+          </div>
+          <div class="metric">
+            <dt>Inglês avançado</dt>
+            <dd>C1</dd>
+            <span class="metric__note">EF SET 66/100</span>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- PALCO 1: TRILHA QUE SE DESENHA COM A ROLAGEM -->
+    <section id="trilha" class="stage stage--trail" data-stage="trail" aria-label="Trajetória profissional">
+      <div class="stage__sticky">
+        <div class="container trail__layout">
+          <div class="trail__head">
+            <div>
+              <p class="eyebrow">01 · TRAJETÓRIA EM CAMPO</p>
+              <h2 class="section-title">Da automação solo ao <em>B2B</em> industrial.</h2>
+            </div>
+            <div class="trail__readout" aria-live="off">
+              <span class="mono-label">PROGRESSO DA TRILHA</span>
+              <span class="trail__pct" id="trail-pct">00%</span>
+            </div>
+          </div>
+
+          <div class="trail__visual" aria-hidden="true">
+            <svg class="trail__svg" viewBox="0 0 1000 220" preserveAspectRatio="none">
+              <path class="trail__bg" d="M 24 165 C 180 165, 210 55, 345 65 C 480 75, 515 170, 665 145 C 800 122, 855 48, 976 52" />
+              <path id="trail-path" class="trail__fg" d="M 24 165 C 180 165, 210 55, 345 65 C 480 75, 515 170, 665 145 C 800 122, 855 48, 976 52" />
+              <circle class="trail__node" cx="24" cy="165" r="5" />
+              <circle class="trail__node" cx="345" cy="65" r="5" />
+              <circle class="trail__node" cx="665" cy="145" r="5" />
+              <circle class="trail__node" cx="976" cy="52" r="5" />
+              <circle id="trail-rider" class="trail__rider" cx="24" cy="165" r="9" />
+            </svg>
+          </div>
+
+          <ol class="trail__milestones">
+            <li class="milestone is-active" data-step="0">
+              <span class="milestone__meta">2023 – 2025 · AUTÔNOMO</span>
+              <h3>Freelancer de Automação com IA</h3>
+              <p>Atendimento automatizado no WhatsApp (Z-API + Google Gemini) com regras de horário, cálculo de taxas e memória de conversa.</p>
+            </li>
+            <li class="milestone" data-step="1">
+              <span class="milestone__meta">JUN 2026 – ATUAL · ELAB USP</span>
+              <h3>Consultor de Startups — Mete Marcha</h3>
+              <p>Apoio a founders em pré-incubação na validação de problema, modelo de negócio e GTM, da descoberta ao MVP, com SCQA e ABOOH.</p>
+            </li>
+            <li class="milestone" data-step="2">
+              <span class="milestone__meta">AGO 2026 – ATUAL · TRACKFY | WAKECAP</span>
+              <h3>Estagiário de Marketing e Dados</h3>
+              <p>Ponte entre Marketing, Comercial e Produto em startup B2B de IoT industrial: 18 concorrentes, ICP em 8 setores, Central de Dashboards com IA e base SDR de 10 mil decisores.</p>
+            </li>
+            <li class="milestone" data-step="3">
+              <span class="milestone__meta">PRÓXIMO PASSO · NOVOS NEGÓCIOS</span>
+              <h3>Visão de mercado + execução com IA</h3>
+              <p>Foco em formação de novos negócios, estratégia B2B e construção rápida de ferramentas que conectam dados à decisão.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- PALCO 2: REEL HORIZONTAL DE PROJETOS -->
+    <section id="projetos" class="stage stage--reel" data-stage="reel" aria-label="Projetos construídos">
+      <div class="stage__sticky">
+        <div class="container reel__head">
+          <div>
+            <p class="eyebrow">02 · PROJETOS EM PRODUÇÃO</p>
+            <h2 class="section-title">Entregas que viraram <em>ferramenta</em>.</h2>
+          </div>
+          <div class="reel__meta">
+            <span class="mono-label" id="reel-counter">01 / 05</span>
+            <div class="reel__bar" aria-hidden="true">
+              <div class="reel__bar-fill" id="reel-bar-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reel__viewport">
+          <div class="reel__track" id="reel-track">
+            <article class="project-card">
+              <span class="project-card__tag">PRODUTO INTERNO · IA APLICADA</span>
+              <h3>Central de Dashboards</h3>
+              <p>Criada do zero com apoio de IA para a Trackfy | WakeCap. Login corporativo, histórico de versões e resumo semanal automático gerado com Gemini. Usada pela equipe no dia a dia.</p>
+              <ul class="chips">
+                <li>JavaScript</li>
+                <li>Supabase</li>
+                <li>Vercel</li>
+                <li>Gemini API</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <span class="project-card__tag">ESTRATÉGIA · DIRETORIA</span>
+              <h3>Radar de 18 Concorrentes</h3>
+              <p>Análise competitiva completa do mercado de IoT industrial: matriz de funcionalidades, radar de ameaças e fichas detalhadas apresentadas à Diretoria para orientar produto e posicionamento.</p>
+              <ul class="chips">
+                <li>Análise de Mercado</li>
+                <li>Posicionamento</li>
+                <li>Produto B2B</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <span class="project-card__tag">GO-TO-MARKET · OUTBOUND</span>
+              <h3>ICP em 8 Setores &amp; Base SDR</h3>
+              <p>Mapeamento de personas, gatilhos de compra e códigos CNAE, SIC e NAICS em 8 setores industriais, seguido da construção de base outbound com ~10 mil decisores em 1,2 mil empresas.</p>
+              <ul class="chips">
+                <li>Apollo.io</li>
+                <li>HubSpot</li>
+                <li>Segmentação B2B</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <span class="project-card__tag">ECOSSISTEMA · USP</span>
+              <h3>Consultoria Mete Marcha (eLab)</h3>
+              <p>Acompanhamento de startups em pré-incubação na USP. Estruturação de hipóteses, validação de modelo de negócio e estratégia de entrada no mercado usando SCQA e ABOOH.</p>
+              <ul class="chips">
+                <li>Validação</li>
+                <li>SCQA &amp; ABOOH</li>
+                <li>MVP</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <span class="project-card__tag">AUTOMAÇÃO · CONVERSACIONAL</span>
+              <h3>Atendimento IA no WhatsApp</h3>
+              <p>Fluxo autônomo de atendimento com Google Gemini e Z-API, com regras de horário de funcionamento, cálculo automático de taxas e memória contínua de conversa.</p>
+              <ul class="chips">
+                <li>Google Gemini</li>
+                <li>Z-API</li>
+                <li>n8n / Make</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPETÊNCIAS & FORMAÇÃO -->
+    <section id="competencias" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 · COMPETÊNCIAS &amp; BASE</p>
+          <h2 class="section-title">Caixa de ferramentas para <em>construir</em>.</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel reveal">
+            <span class="mono-label">ESTRATÉGIA &amp; NOVOS NEGÓCIOS</span>
+            <h3>Mercado, ICP e Go-to-Market</h3>
+            <p>Validação de modelo de negócio, análise de mercado e concorrência, definição de ICP, segmentação industrial (CNAE/SIC/NAICS) e ponte entre Marketing, Produto e Comercial.</p>
+          </article>
+
+          <article class="panel reveal">
+            <span class="mono-label">IA APLICADA &amp; AUTOMAÇÃO</span>
+            <h3>Protótipos rápidos em produção</h3>
+            <p>Desenvolvimento assistido com Gemini e Claude, engenharia de prompts, fluxos em n8n e Make.com, e ferramentas web sob medida para resolver gargalos reais da operação.</p>
+          </article>
+
+          <article class="panel reveal">
+            <span class="mono-label">DADOS &amp; TECNOLOGIA</span>
+            <h3>Do dado bruto ao dashboard</h3>
+            <p>Python (pandas), SQL, Power BI, Excel avançado, Supabase, GitHub, Vercel e HTML/CSS/JavaScript para colocar análises e interfaces no ar.</p>
+          </article>
+
+          <article class="panel reveal">
+            <span class="mono-label">COMERCIAL &amp; IDIOMAS</span>
+            <h3>Prospecção B2B e comunicação</h3>
+            <p>Apollo.io, HubSpot, LeadJet, higiene e enriquecimento de base. Português nativo, Inglês C1 (EF SET 66/100) e Espanhol básico.</p>
+          </article>
+        </div>
+
+        <div class="edu-band reveal">
+          <div>
+            <span class="mono-label">FORMAÇÃO</span>
+            <ul class="edu-list">
+              <li><strong>Bacharelado em Marketing — USP</strong> <span>2026 – 2029 (previsto)</span></li>
+              <li><strong>Técnico em Administração — ETEC Arujá</strong> <span>2023 – 2025</span></li>
+              <li><strong>Extensão em Nuvem AWS: Serviços e Cibersegurança</strong> <span>2024</span></li>
+            </ul>
+          </div>
+          <div>
+            <span class="mono-label">CERTIFICAÇÕES</span>
+            <ul class="edu-list">
+              <li><strong>EF SET English Certificate (66/100 · C1)</strong></li>
+              <li><strong>Framework Scrum — Samsung Ocean USP</strong></li>
+              <li><strong>Growth Marketing Essencial 2.0 — Conversion</strong></li>
+              <li><strong>Complex Systems &amp; Modeling (NetLogo) — EACH-USP</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO + WORDMARK MEDIDO -->
+    <footer id="contato" class="footer">
+      <div class="container">
+        <div class="footer__top reveal">
+          <div>
+            <p class="eyebrow">04 · CONTATO DIRETO</p>
+            <h2 class="section-title">Vamos tirar uma ideia do <em>papel</em>?</h2>
+            <p class="footer__note">Aberto a conversas sobre novos negócios, marketing B2B, dados e projetos com IA aplicada.</p>
+          </div>
+          <div class="footer__links">
+            <button type="button" class="btn btn--primary" id="copy-email" data-email="fabricioiago.c@gmail.com">
+              Copiar fabricioiago.c@gmail.com
+            </button>
+            <a class="btn btn--ghost" href="https://linkedin.com/in/fabricio-iago" target="_blank" rel="noopener noreferrer">linkedin.com/in/fabricio-iago</a>
+            <a class="btn btn--ghost" href="https://github.com/fabricioiagoc" target="_blank" rel="noopener noreferrer">github.com/fabricioiagoc</a>
+          </div>
+        </div>
+
+        <div class="wordmark-wrap" aria-hidden="true">
+          <div class="wordmark" id="wordmark">FABRICIO IAGO</div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>São Paulo, SP · Brasil</span>
+          <span>Fabricio Iago Macedo de Carvalho</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
