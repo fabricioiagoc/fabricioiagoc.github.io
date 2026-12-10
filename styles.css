@@ -117,26 +117,50 @@ a {
 
 /* INTRO */
 .intro {
-  padding: 84px 0 56px;
+  padding: 64px 0 56px;
   border-bottom: 1px solid var(--line);
+}
+
+.intro__top {
+  display: grid;
+  grid-template-columns: 1.45fr 0.78fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.intro__photo {
+  margin: 0;
+}
+
+.intro__photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+}
+
+.intro__photo figcaption {
+  margin-top: 10px;
+  text-align: right;
 }
 
 .kicker {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.78rem;
   color: var(--accent);
-  margin: 0 0 20px;
+  margin: 0 0 18px;
   letter-spacing: 0.02em;
 }
 
 .intro__title {
   font-family: 'Newsreader', Georgia, serif;
-  font-size: clamp(2.3rem, 5.2vw, 4rem);
+  font-size: clamp(2.1rem, 4.4vw, 3.5rem);
   font-weight: 400;
   line-height: 1.08;
   letter-spacing: -0.025em;
-  margin: 0 0 36px;
-  max-width: 22ch;
+  margin: 0 0 26px;
+  max-width: 19ch;
 }
 
 .intro__title em {
@@ -144,18 +168,11 @@ a {
   color: var(--accent);
 }
 
-.intro__grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  gap: 40px;
-  align-items: start;
-}
-
 .intro__lead {
-  margin: 0;
-  font-size: 1.06rem;
+  margin: 0 0 24px;
+  font-size: 1.03rem;
   color: var(--ink-2);
-  max-width: 56ch;
+  max-width: 54ch;
 }
 
 .intro__lead strong {
@@ -165,10 +182,10 @@ a {
 
 .intro__links {
   display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding-left: 24px;
-  border-left: 1px solid var(--line);
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
   font-size: 0.92rem;
 }
 
@@ -463,20 +480,17 @@ a {
     padding: 56px 0 40px;
   }
 
-  .intro__grid,
+  .intro__top,
   .facts,
   .cols-2,
   .footer__grid,
   .timeline li {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 24px;
   }
 
-  .intro__links {
-    padding-left: 0;
-    border-left: none;
-    padding-top: 16px;
-    border-top: 1px solid var(--line);
+  .intro__photo {
+    max-width: 320px;
   }
 
   .facts {
